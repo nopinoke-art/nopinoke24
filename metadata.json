@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Roti Noh - Coffee Bun Perfection",
+  "description": "A premium, responsive landing page for Roti Noh, a specialty coffee bun bakery featuring elegant design and an AI-powered bun recommender.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
